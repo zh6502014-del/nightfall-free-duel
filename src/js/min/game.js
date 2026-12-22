@@ -343,7 +343,7 @@
     ${NDHeader.site({page:"home",cls:"home-top",left:`<div class="home-brand"><span>NIGHTFALL DUEL</span><button type="button" class="home-version" onclick="showVersionInfo()" aria-label="版本資訊 V${NIGHTFALL_VERSION}"><span class="home-version-no">V${NIGHTFALL_VERSION}</span>ⓘ</button></div>`})}
     <section class="home-intro"><p class="home-eyebrow">暮色降臨 · 由你啟程</p><h1 id="home-title">黑夜之中，<br>選擇你的道路。</h1><p>走進四位英雄的往事，或以手中卡牌迎接一場決鬥。</p></section>
     <nav class="home-modes" aria-label="選擇遊戲玩法">
-      <a class="home-mode home-story" href="story.html" aria-labelledby="home-story-title">
+      <a class="home-mode home-story" href="../nightfall-story-v1/index.html" aria-labelledby="home-story-title">
         <img class="home-mode-art" src="assets/characters/assassin.webp" alt="">
         <div class="home-mode-copy"><p class="home-eyebrow">01 / CHRONICLES</p><h2 id="home-story-title">故事玩法</h2><p>追尋鐘聲背後的名字。探索四條起源故事線，完成節點挑戰，解鎖記憶卡面。</p><div class="home-tags"><span>四位英雄</span><span>章節挑戰</span><span>卡面收藏</span></div><span class="home-enter">進入故事 <span aria-hidden="true">→</span></span></div>
       </a>
